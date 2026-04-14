@@ -1,3 +1,16 @@
+## [mmclient-v0.7.1] - 2026-04-14
+
+### New Features
+
+- Enable static ffmpeg linking (93766f504bcc163b007ec6299866529038f183bb)
+- Enable hardware acceleration in static build (aa587005ec8dea1599eb9956c2c834b4f2abc49d)
+- Enable all possible build features for ffmpeg-sys (91257ac3dcdd03021a02c2b0b3b6da968d5de21a)
+
+### Bugfixes
+
+- Correctly size descriptor pool (a70b6f95df4857b2c63a9891d49a7a692e0969e6)
+- Move gpl libraries behind license feature flag (b2ef7d4ef49ce2d19aed7fd82b13ebabcf5c4e80)
+
 ## [mmserver-v0.8.4] - 2025-05-21
 
 ### Bugfixes
